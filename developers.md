@@ -4,5 +4,5 @@ This client is mainly focused on 'streaming' the games. These parts of the code 
 
 ## Rom Path Resolver
 
-https://github.com/tacocats/RommStream/blob/master/src/utils/playPath.ts
-https://github.com/tacocats/RommStream/blob/master/src/utils/resolvePlayPath.ts
+- https://github.com/tacocats/RommStream/blob/master/src/utils/playPath.ts
+- https://github.com/tacocats/RommStream/blob/master/src/utils/resolvePlayPath.ts
