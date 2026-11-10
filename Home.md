@@ -1,1 +1,1 @@
-[[developers]]
+Documentation has been moved to https://github.com/tacocats/EmuPlay/tree/master/docs & https://emuplay.app/
